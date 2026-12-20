@@ -15,10 +15,10 @@
 - 네이버 블로그: https://blog.naver.com/hotdeal__today
 - 스레드: https://www.threads.com/@hotdeal___today
 - 인스타그램: https://www.instagram.com/hotdeal___today/
-- 카카오톡 실시간 공유방: https://open.kakao.com/o/gX92YC1i
+- 카카오톡 실시간 공유방: https://open.kakao.com/o/gukJmM1i
 
 ## FAQ
 1. **Q. 오늘 최저가 레이더는 일반 핫딜 사이트와 무엇이 다른가요?**
    - A. 판매자의 정가 표기나 단순 할인 배지를 믿지 않고, 최근 2주 실제 가격 추이 그래프에서 진짜 최저점을 찍은 생필품·대란템만 하루 5개 정제해 제공합니다.
 2. **Q. 실시간 최저가 구매 링크는 어디서 받을 수 있나요?**
-   - A. 공식 카카오톡 오픈채팅방(https://open.kakao.com/o/gX92YC1i)에서 매일 검증된 TOP 5 구매 링크와 매시간 급락 특가 속보를 무료로 받아볼 수 있습니다.
+   - A. 공식 카카오톡 오픈채팅방(https://open.kakao.com/o/gukJmM1i)에서 매일 검증된 TOP 5 구매 링크와 매시간 급락 특가 속보를 무료로 받아볼 수 있습니다.
